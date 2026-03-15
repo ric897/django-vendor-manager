@@ -1,0 +1,5 @@
+django>=4.2,<5.0
+djangorestframework>=3.14
+celery>=5.3
+redis>=5.0
+django-allauth>=0.57
